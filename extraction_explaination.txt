@@ -1,0 +1,81 @@
+# Import the library used to send requests to the API
+import requests
+# Import pandas to build and work with tables (DataFrames)
+import pandas as pd
+
+# The web address of the API
+url = "https://api.restcountries.com/countries/v5"
+# Send your API key with every request to prove who you are (replace YOUR_KEY)
+headers = {"Authorization": "Bearer YOUR_KEY"}
+
+# ---------- 1. Get all countries ----------
+
+# Create an empty list that will hold all the countries
+rows = []
+# The API gives 100 countries per page, so start at 0, then 100, then 200 (254 total)
+for offset in [0, 100, 200]:
+    # Ask the API for one page: "limit" = page size, "offset" = where to start. timeout=30 stops waiting after 30 seconds
+    r = requests.get(url, headers=headers, params={"limit": 100, "offset": offset}, timeout=30)
+    # Convert the response to Python data, go to the list of countries inside it, and add them to rows
+    rows += r.json()["data"]["objects"]
+
+# ---------- 2. Flatten and keep only the columns you want ----------
+
+# Turn the list of countries into a table; nested dictionaries become columns like names_common
+df = pd.json_normalize(rows, sep="_")
+
+# Start the list of columns we want to keep
+cols = ["names_common", "names_official", "codes_alpha_2", "region", "population",
+        # Continue the list: area, geography, government and UN information
+        "area_kilometers", "landlocked", "government_type",
+        # Continue the list: UN membership, sovereignty and measurement system
+        "classification_un_member", "classification_sovereign",
+        "units_measurement_system",
+        # These last 5 columns contain lists, so they are cleaned in steps 3 and 4
+        "borders", "calling_codes", "continents", "currencies", "languages"]
+
+# Keep only those columns; .copy() makes an independent table so pandas doesn't show warnings later
+df = df[cols].copy()
+
+# ---------- 3. Lists of text -> one text value ----------
+
+# Go through the 3 columns that contain simple lists
+for col in ["borders", "calling_codes", "continents"]:
+    # Join each list into one string: ["GEO", "RUS"] becomes "GEO, RUS" (an empty list becomes "")
+    df[col] = df[col].apply(lambda x: ", ".join(x))
+
+# ---------- 4. Lists of dictionaries -> keep just the names ----------
+
+# For each country, take the "name" from every currency dictionary and join them into one string
+df["currencies"] = df["currencies"].apply(lambda x: ", ".join(c["name"] for c in x))
+# For each country, take the "name" from every language dictionary and join them into one string
+df["languages"] = df["languages"].apply(lambda x: ", ".join(l["name"] for l in x))
+
+# ---------- 5. Empty text -> NaN ----------
+
+# Replace the empty strings left by empty lists with NaN, so all missing values look the same
+df = df.replace("", pd.NA)
+
+# Show the table size as (rows, columns); expect (254, 16)
+print(df.shape)
+# Show the first 5 rows
+df.head()
+
+
+
+
+
+
+
+
+
+
+
+
+1-lambda x: ... is a tiny one-line function. apply runs it once for every row in the column, and x is that row’s value (for example, the list ["GEO", "RUS"]).
+
+2-", ".join(...) glues the items of a list together with a comma and a space between them.
+
+3-c["name"] for c in x loops over each currency dictionary c in the list x and picks out its "name". For example, [{'code': 'RUB', 'name': 'Russian ruble', ...}] becomes "Russian ruble".
+
+4-rows += ... is shorthand for rows = rows + .... It adds the new page of countries to the end of the list.
