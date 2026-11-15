@@ -55,11 +55,11 @@ df["languages"] = df["languages"].apply(lambda x: ", ".join(l["name"] for l in x
 
 # Replace the empty strings left by empty lists with NaN, so all missing values look the same
 df = df.replace("", pd.NA)
-
 # Show the table size as (rows, columns); expect (254, 16)
 print(df.shape)
 # Show the first 5 rows
 df.head()
+df.to_csv("final_extraction.csv")
 
 
 
