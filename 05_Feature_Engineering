@@ -1,0 +1,23 @@
+import pandas as pd
+import numpy as np
+
+df = pd.read_csv("countrydf_cleaned.csv")
+
+df["num_languages"] = 0
+df["num_currencies"] = 0
+df["num_borders"] = 0
+
+for i in range(len(df)):
+    if pd.notna(df.loc[i, "languages"]):
+        df.loc[i, "num_languages"] = len(df.loc[i, "languages"].split(","))
+
+    if pd.notna(df.loc[i, "currencies"]):
+        df.loc[i, "num_currencies"] = len(df.loc[i, "currencies"].split(","))
+
+    if df.loc[i, "borders"] != "No land borders" and pd.notna(df.loc[i, "borders"]):
+        df.loc[i, "num_borders"] = len(df.loc[i, "borders"].split(","))
+
+df["population_density"] = df["population"] / df["area_kilometers"]
+df["log_area"] = np.log1p(df["area_kilometers"])
+
+df.to_csv("countrydf_features.csv", index=False)
