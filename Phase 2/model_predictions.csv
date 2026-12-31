@@ -1,0 +1,253 @@
+names_common,codes_alpha_2,region,data_set,population,predicted_population
+Abkhazia,,Asia,train,244236,939920
+Afghanistan,AF,Asia,train,43844000,54551631
+Albania,AL,Europe,train,2335930,3568871
+Algeria,DZ,Africa,train,47400000,38082246
+American Samoa,AS,Oceania,train,43268,9166
+Andorra,AD,Europe,test,90271,379060
+Angola,AO,Africa,train,38778554,26769261
+Anguilla,AI,Americas,train,16010,15899
+Antarctica,AQ,Antarctic,test,1300,9624
+Antigua and Barbuda,AG,Americas,train,106365,187960
+Argentina,AR,Americas,train,46466688,34997308
+Armenia,AM,Asia,train,3103900,8333181
+Aruba,AW,Americas,test,110625,25442
+Australia,AU,Oceania,train,27921150,13065808
+Austria,AT,Europe,train,9228795,6393538
+Azerbaijan,AZ,Asia,train,10273450,14912381
+Bahamas,BS,Americas,train,398165,908317
+Bahrain,BH,Asia,train,1603260,788096
+Bangladesh,BD,Asia,train,169828911,19934060
+Barbados,BB,Americas,train,261692,185163
+Belarus,BY,Europe,train,9056080,11560122
+Belgium,BE,Europe,train,11947050,4492690
+Belize,BZ,Americas,test,418982,2835588
+Benin,BJ,Africa,train,13551992,7228823
+Bermuda,BM,Americas,train,64055,11966
+Bhutan,BT,Asia,train,790718,7065465
+Bolivia,BO,Americas,train,11365333,25716159
+Bosnia and Herzegovina,BA,Europe,train,3412000,5954357
+Botswana,BW,Africa,train,2515633,19514957
+Brazil,BR,Americas,train,214211951,58325340
+British Indian Ocean Territory,IO,Africa,train,2000,16559
+British Virgin Islands,VG,Americas,train,38984,20947
+Brunei,BN,Asia,train,458600,2516152
+Bulgaria,BG,Europe,train,6423207,7443191
+Burkina Faso,BF,Africa,train,22489126,11706678
+Burundi,BI,Africa,train,12332788,3727296
+Cabo Verde,CV,Africa,train,491233,818655
+Cambodia,KH,Asia,test,17816143,16439319
+Cameroon,CM,Africa,train,29442327,17480090
+Canada,CA,Americas,train,41798407,70205993
+Caribbean Netherlands,BQ,Americas,train,31980,38936
+Cayman Islands,KY,Americas,train,90577,28395
+Central African Republic,CF,Africa,train,5513282,20251663
+Chad,TD,Africa,train,20031602,30025641
+Chile,CL,Americas,test,20150948,15602779
+China,CN,Asia,test,1404890000,194806999
+Christmas Island,CX,Oceania,train,1692,6723
+Cocos (Keeling) Islands,CC,Oceania,train,593,1957
+Colombia,CO,Americas,train,53399171,19528459
+Comoros,KM,Africa,train,944388,654783
+Congo,CG,Africa,train,6332961,16125777
+Cook Islands,CK,Oceania,train,15040,7421
+Costa Rica,CR,Americas,train,5160700,3597581
+Croatia,HR,Europe,train,3874993,5160744
+Cuba,CU,Americas,train,9434593,3788801
+Curaçao,CW,Americas,test,155826,45915
+Cyprus,CY,Europe,train,996600,1474696
+Czechia,CZ,Europe,train,10903655,6824510
+DRC,CD,Africa,train,116452000,56049087
+Denmark,DK,Europe,train,6044001,4449025
+Djibouti,DJ,Africa,train,1066809,3375421
+Dominica,DM,Americas,train,65431,250857
+Dominican Republic,DO,Americas,train,11532151,3503429
+Ecuador,EC,Americas,test,18135478,9028064
+Egypt,EG,Africa,test,108613296,23772204
+El Salvador,SV,Americas,train,6029976,2219075
+Equatorial Guinea,GQ,Africa,train,1795834,4131565
+Eritrea,ER,Africa,train,3682669,9017052
+Estonia,EE,Europe,train,1360745,4567617
+Eswatini,SZ,Africa,train,1235549,2126952
+Ethiopia,ET,Africa,train,111652998,25058387
+Falkland Islands,FK,Americas,test,3662,228684
+Faroe Islands,FO,Europe,train,55466,77620
+Fiji,FJ,Oceania,test,902623,592802
+Finland,FI,Europe,train,5662086,15084500
+France,FR,Europe,train,69081996,17832712
+French Guiana,GF,Americas,train,254541,940360
+French Polynesia,PF,Oceania,train,278786,43514
+French Southern and Antarctic Lands,TF,Antarctic,train,400,132
+Gabon,GA,Africa,train,2469296,11582377
+Gambia,GM,Africa,train,2422712,2005305
+Georgia,GE,Asia,train,3657000,13249685
+Germany,DE,Europe,train,83298787,14072110
+Ghana,GH,Africa,test,34378768,10877895
+Gibraltar,GI,Europe,train,38196,7071
+Greece,GR,Europe,train,10372335,8184193
+Greenland,GL,Americas,train,56945,3842280
+Grenada,GD,Americas,train,109021,163978
+Guadeloupe,GP,Americas,train,400132,76463
+Guam,GU,Oceania,train,153836,17582
+Guatemala,GT,Americas,test,18406359,5431556
+Guernsey,GG,Europe,train,64781,17831
+Guinea,GN,Africa,train,17521167,11058516
+Guinea-Bissau,GW,Africa,train,1890252,4295885
+Guyana,GY,Americas,train,956044,7866384
+Haiti,HT,Americas,train,11867032,2847786
+Honduras,HN,Americas,train,10186738,5528696
+Hong Kong,HK,Asia,test,7498100,306085
+Hungary,HU,Europe,train,9488428,6764665
+Iceland,IS,Europe,train,397710,4963110
+India,IN,Asia,train,1429404000,131622497
+Indonesia,ID,Asia,test,290125073,80253343
+Iran,IR,Asia,train,87134000,74177618
+Iraq,IQ,Asia,train,46118793,43935384
+Ireland,IE,Europe,train,5525600,6409034
+Isle of Man,IM,Europe,train,84975,47806
+Israel,IL,Asia,train,10296300,7564425
+Italy,IT,Europe,train,58949500,14160575
+Ivory Coast,CI,Africa,train,33293101,12818625
+Jamaica,JM,Americas,test,2774538,1193736
+Japan,JP,Asia,test,122690000,23089628
+Jersey,JE,Europe,test,104540,22133
+Jordan,JO,Asia,train,11937000,15167666
+Kazakhstan,KZ,Asia,train,20633529,107659329
+Kenya,KE,Africa,train,54227015,19485121
+Kiribati,KI,Oceania,train,120740,72669
+Kosovo,XK,Europe,train,1582322,464834
+Kuwait,KW,Asia,train,4881254,6304316
+Kyrgyzstan,KG,Asia,test,7404300,25960788
+Laos,LA,Asia,train,7745000,25788975
+Latvia,LV,Europe,train,1828600,5544371
+Lebanon,LB,Asia,train,5895466,5204461
+Lesotho,LS,Africa,train,2116427,2883041
+Liberia,LR,Africa,train,5248621,7184917
+Libya,LY,Africa,train,7539852,32293779
+Liechtenstein,LI,Europe,test,41228,211293
+Lithuania,LT,Europe,test,2890874,5578934
+Luxembourg,LU,Europe,train,690959,1171462
+Macau,MO,Asia,train,686500,42972
+Madagascar,MG,Africa,test,32658977,13609227
+Malawi,MW,Africa,train,21201635,8202597
+Malaysia,MY,Asia,train,34389400,34148994
+Maldives,MV,Asia,train,515132,473374
+Mali,ML,Africa,train,23929000,26693076
+Malta,MT,Europe,train,588254,234500
+Marshall Islands,MH,Oceania,test,37548,43523
+Martinique,MQ,Americas,train,378243,62616
+Mauritania,MR,Africa,train,4927532,24134690
+Mauritius,MU,Africa,test,1240316,688158
+Mayotte,YT,Africa,train,226915,44853
+Mexico,MX,Americas,train,131231919,26241558
+Micronesia,FM,Oceania,train,75817,82486
+Moldova,MD,Europe,train,2365600,3900660
+Monaco,MC,Europe,train,38857,19541
+Mongolia,MN,Asia,train,3591120,72092399
+Montenegro,ME,Europe,test,622902,2394296
+Montserrat,MS,Americas,train,4386,16918
+Morocco,MA,Africa,train,37254695,16893413
+Mozambique,MZ,Africa,train,34958973,21046968
+Myanmar,MM,Asia,test,51375327,45677963
+Namibia,NA,Africa,test,3022401,34769609
+Naoero,NR,Oceania,train,11680,13469
+Nepal,NP,Asia,train,30034040,19905429
+Netherlands,NL,Europe,test,18192693,4378624
+New Caledonia,NC,Oceania,train,264596,98195
+New Zealand,NZ,Oceania,train,4993923,2571536
+Nicaragua,NI,Americas,train,6874748,5991131
+Niger,NE,Africa,test,27522750,27005741
+Nigeria,NG,Africa,test,223800000,22737285
+Niue,NU,Oceania,train,1681,10603
+Norfolk Island,NF,Oceania,train,2188,3613
+North Korea,KP,Asia,train,25950000,17854404
+North Macedonia,MK,Europe,train,1836713,3358501
+Northern Cyprus,,Europe,train,382836,221607
+Northern Mariana Islands,MP,Oceania,train,46078,16043
+Norway,NO,Europe,train,5636904,19803342
+Oman,OM,Asia,train,5454352,29836776
+Pakistan,PK,Asia,train,241499431,58246628
+Palau,PW,Oceania,test,16733,72241
+Palestine,PS,Asia,train,5557096,387000
+Panama,PA,Americas,test,4064780,3281073
+Papua New Guinea,PG,Oceania,test,11781559,4963810
+Paraguay,PY,Americas,train,6109644,12287685
+Peru,PE,Americas,train,34157732,25376319
+Philippines,PH,Asia,train,114849400,24150180
+Pitcairn Islands,PN,Oceania,train,35,3785
+Poland,PL,Europe,train,37221000,13089866
+Portugal,PT,Europe,train,11424031,6727438
+Puerto Rico,PR,Americas,test,3184195,212452
+Qatar,QA,Asia,train,3370611,4987131
+Romania,RO,Europe,train,19041322,11292349
+Russia,RU,Europe,test,146028325,115679045
+Rwanda,RW,Africa,test,14418145,3992208
+Réunion,RE,Africa,train,840974,126504
+Saint Barthélemy,BL,Americas,train,4255,7155
+"Saint Helena, Ascension and Tristan da Cunha",SH,Africa,train,53192,34045
+Saint Kitts and Nevis,KN,Americas,test,54338,141086
+Saint Lucia,LC,Americas,test,184100,225198
+Saint Martin,MF,Americas,test,38659,17065
+Saint Pierre and Miquelon,PM,Americas,train,5790,27081
+Saint Vincent and the Grenadines,VC,Americas,test,109296,175331
+Samoa,WS,Oceania,train,205557,194964
+San Marino,SM,Europe,train,33605,124980
+Saudi Arabia,SA,Asia,train,35325004,85722384
+Senegal,SN,Africa,train,19575061,9794219
+Serbia,RS,Europe,train,6532019,6577704
+Seychelles,SC,Africa,test,123565,302897
+Sierra Leone,SL,Africa,train,8460512,5654760
+Singapore,SG,Asia,train,6208500,1017624
+Sint Maarten,SX,Americas,test,58477,16326
+Slovakia,SK,Europe,train,5403009,4773281
+Slovenia,SI,Europe,train,2138751,2950738
+Solomon Islands,SB,Oceania,train,828857,624498
+Somalia,SO,Africa,train,20305907,20510019
+Somaliland,,Africa,test,4914100,1964557
+South Africa,ZA,Africa,test,63015904,71049267
+South Georgia,GS,Antarctic,train,30,91
+South Korea,KR,Asia,train,51106229,16146065
+South Ossetia,,Asia,train,56520,608554
+South Sudan,SS,Africa,train,12703714,18295477
+Spain,ES,Europe,train,49935642,25252481
+Sri Lanka,LK,Asia,train,21756000,9822344
+Sudan,SD,Africa,train,53282719,37019048
+Suriname,SR,Americas,train,616500,6784460
+Svalbard and Jan Mayen,SJ,Europe,train,2562,748975
+Sweden,SE,Europe,train,10621725,15965719
+Switzerland,CH,Europe,train,9154896,5844805
+Syria,SY,Asia,train,26472497,22557170
+São Tomé and Príncipe,ST,Africa,train,220372,375530
+Taiwan,TW,Asia,train,23204000,1287390
+Tajikistan,TJ,Asia,train,10721000,21637439
+Tanzania,TZ,Africa,train,70038850,25410811
+Thailand,TH,Asia,train,70250751,39292422
+Timor-Leste,TL,Asia,train,1409452,6306869
+Togo,TG,Africa,train,8095498,4978848
+Tokelau,TK,Oceania,train,1411,2192
+Tonga,TO,Oceania,train,100179,94180
+Trinidad and Tobago,TT,Americas,test,1512779,714212
+Tunisia,TN,Africa,train,11992843,8858979
+Turkey,TR,Asia,train,86092168,49479323
+Turkmenistan,TM,Asia,train,7057841,42205700
+Turks and Caicos Islands,TC,Americas,train,52299,56960
+Tuvalu,TV,Oceania,test,10643,11163
+Uganda,UG,Africa,train,45905417,12089308
+Ukraine,UA,Europe,train,28700000,18725885
+United Arab Emirates,AE,Asia,train,11027129,14628820
+United Kingdom,GB,Europe,train,66912637,11408158
+United States,US,Americas,train,341784857,61451136
+United States Minor Outlying Islands,UM,Americas,test,300,9331
+United States Virgin Islands,VI,Americas,test,87146,32953
+Uruguay,UY,Americas,train,3480601,7163815
+Uzbekistan,UZ,Asia,train,39047321,40251377
+Vanuatu,VU,Oceania,train,321409,475522
+Vatican City,VA,Europe,train,882,1881
+Venezuela,VE,Americas,train,28633711,17325456
+Vietnam,VN,Asia,train,102300000,30958928
+Wallis and Futuna,WF,Oceania,test,11151,6910
+Western Sahara,EH,Africa,train,510713,1387286
+Yemen,YE,Asia,train,32684503,39907530
+Zambia,ZM,Africa,train,23003214,20336657
+Zimbabwe,ZW,Africa,train,16175966,41840987
+Åland Islands,AX,Europe,test,30654,102077

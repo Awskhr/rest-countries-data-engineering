@@ -1,0 +1,255 @@
+names_common,codes_alpha_2,region,population,area_kilometers,landlocked,cars_driving_side,date_start_of_week,classification_un_member,classification_sovereign,units_measurement_system,borders,calling_codes,continents,currencies,languages,num_languages,population_density,num_currencies,log_area,no_land_borders
+Abkhazia,,Asia,244236,8665.0,False,right,monday,False,True,metric,"GEO, RUS",7,Asia,Russian ruble,"Abkhaz, Russian",2,28.1864974033468,1,3.9377685670499356,0
+Afghanistan,AF,Asia,43844000,652230.0,True,right,monday,True,True,metric,"IRN, PAK, TKM, UZB, TJK, CHN",93,Asia,Afghan afghani,"Dari, Pashto, Turkmen",3,67.22168560170492,1,5.8144007707576035,0
+Albania,AL,Europe,2335930,28748.0,False,right,monday,True,True,metric,"MNE, GRC, MKD, UNK",355,Europe,Albanian lek,Albanian,1,81.25539167942118,1,4.45860763618471,0
+Algeria,DZ,Africa,47400000,2381741.0,False,right,sunday,True,True,metric,"TUN, LBY, NER, ESH, MRT, MLI, MAR",213,Africa,Algerian dinar,Arabic,1,19.901408255557595,1,6.37689453280315,0
+American Samoa,AS,Oceania,43268,199.0,False,right,monday,False,False,imperial,No land borders,1,Oceania,United States dollar,"English, Samoan",2,217.42713567839195,1,2.298853076409707,1
+Andorra,AD,Europe,90271,468.0,True,right,monday,True,True,metric,"FRA, ESP",376,Europe,Euro,Catalan,1,192.88675213675214,1,2.670245853074124,0
+Angola,AO,Africa,38778554,1246700.0,False,right,monday,True,True,metric,"COG, COD, ZMB, NAM",244,Africa,Angolan kwanza,Portuguese,1,31.104960295179275,1,6.0957619594775005,0
+Anguilla,AI,Americas,16010,91.0,False,left,monday,False,False,metric,No land borders,1,North America,Eastern Caribbean dollar,English,1,175.93406593406593,1,1.9590413923210936,1
+Antarctica,AQ,Antarctic,1300,14000000.0,False,right,monday,False,False,metric,No land borders,672,Antarctica,No official currency,No official language,0,9.285714285714286e-05,0,7.146128035678238,1
+Antigua and Barbuda,AG,Americas,106365,442.0,False,left,monday,True,True,metric,No land borders,1,North America,Eastern Caribbean dollar,English,1,240.6447963800905,1,2.645422269349092,1
+Argentina,AR,Americas,46466688,2780400.0,False,right,monday,True,True,metric,"BOL, BRA, CHL, PRY, URY",54,South America,Argentine peso,"Guarani, Spanish",2,16.712231333621062,1,6.4441072798376,0
+Armenia,AM,Asia,3103900,29743.0,True,right,monday,True,True,metric,"AZE, GEO, IRN, TUR",374,Asia,Armenian dram,Armenian,1,104.35732777460242,1,4.473384771103771,0
+Aruba,AW,Americas,110625,180.0,False,right,monday,False,False,metric,No land borders,297,North America,Aruban florin,"Dutch, Papiamento",2,614.5833333333334,1,2.255272505103306,1
+Australia,AU,Oceania,27921150,7692024.0,False,left,monday,True,True,metric,No land borders,61,Oceania,Australian dollar,English,1,3.6298833700986894,1,6.886040630617314,1
+Austria,AT,Europe,9228795,83871.0,True,right,monday,True,True,metric,"CZE, DEU, HUN, ITA, LIE, SVK, SVN, CHE",43,Europe,Euro,German,1,110.03559037092678,1,4.923611821172853,0
+Azerbaijan,AZ,Asia,10273450,86600.0,True,right,monday,True,True,metric,"ARM, GEO, IRN, RUS, TUR",994,"Europe, Asia",Azerbaijani manat,Azerbaijani,1,118.6310623556582,1,4.937517892017347,0
+Bahamas,BS,Americas,398165,13943.0,False,left,monday,True,True,metric,No land borders,1,North America,"Bahamian dollar, United States dollar",English,1,28.5566233952521,2,4.144356227368183,1
+Bahrain,BH,Asia,1603260,765.0,False,right,monday,True,True,metric,No land borders,973,Asia,Bahraini dinar,Arabic,1,2095.764705882353,1,2.8836614351536176,1
+Bangladesh,BD,Asia,169828911,147570.0,False,left,sunday,True,True,metric,"MMR, IND",880,Asia,Bangladeshi taka,Bengali,1,1150.8362878633868,1,5.168998077278994,0
+Barbados,BB,Americas,261692,430.0,False,left,monday,True,True,metric,No land borders,1,North America,Barbadian dollar,English,1,608.586046511628,1,2.6334684555795866,1
+Belarus,BY,Europe,9056080,207600.0,True,right,monday,True,True,metric,"LVA, LTU, POL, RUS, UKR",375,Europe,Belarusian ruble,"Belarusian, Russian",2,43.62273603082852,1,5.31722734917642,0
+Belgium,BE,Europe,11947050,30528.0,False,right,monday,True,True,metric,"FRA, DEU, LUX, NLD",32,Europe,Euro,"German, French, Dutch",3,391.3472877358491,1,4.484698353024001,0
+Belize,BZ,Americas,418982,22966.0,False,right,monday,True,True,metric,"GTM, MEX",501,North America,Belize dollar,"Belize Kriol, English, Spanish",3,18.243577462335626,1,4.361085360488826,0
+Benin,BJ,Africa,13551992,112622.0,False,right,monday,True,True,metric,"BFA, NER, NGA, TGO",229,Africa,West African CFA franc,French,1,120.3316581129797,1,5.051623235500562,0
+Bermuda,BM,Americas,64055,54.0,False,left,monday,False,False,metric,No land borders,1,North America,Bermudian dollar,English,1,1186.2037037037037,1,1.7323937598229686,1
+Bhutan,BT,Asia,790718,38394.0,True,left,monday,True,True,metric,"CHN, IND",975,Asia,"Bhutanese ngultrum, Indian rupee",Dzongkha,1,20.594832525915507,2,4.584263360552735,0
+Bolivia,BO,Americas,11365333,1098581.0,True,right,monday,True,True,metric,"ARG, BRA, CHL, PRY, PER",591,South America,Bolivian boliviano,"Aymara, Guarani, Quechua, Spanish",4,10.34546656095454,1,6.0408320836107805,0
+Bosnia and Herzegovina,BA,Europe,3412000,51209.0,False,right,monday,True,True,metric,"HRV, MNE, SRB",387,Europe,Bosnia and Herzegovina convertible mark,"Bosnian, Croatian, Serbian",3,66.62891288640668,1,4.709346295093871,0
+Botswana,BW,Africa,2515633,582000.0,True,left,monday,True,True,metric,"NAM, ZAF, ZMB, ZWE",267,Africa,Botswana pula,"English, Tswana",2,4.322393470790378,1,5.764922984649888,0
+Bouvet Island,BV,Antarctic,0,49.0,False,right,monday,False,False,metric,No land borders,47,Antarctica,Norwegian krone,Norwegian,1,0.0,1,1.6901960800285136,1
+Brazil,BR,Americas,214211951,8515767.0,False,right,sunday,True,True,metric,"ARG, BOL, COL, GUF, GUY, PRY, PER, SUR, URY, VEN",55,South America,Brazilian real,Portuguese,1,25.154745426923963,1,6.93022377019247,0
+British Indian Ocean Territory,IO,Africa,2000,60.0,False,right,monday,False,False,metric,No land borders,246,Asia,United States dollar,English,1,33.333333333333336,1,1.7781512503836436,1
+British Virgin Islands,VG,Americas,38984,151.0,False,left,monday,False,False,metric,No land borders,1,North America,United States dollar,English,1,258.17218543046357,1,2.1789769472931693,1
+Brunei,BN,Asia,458600,5765.0,False,left,monday,True,True,metric,MYS,673,Asia,"Brunei dollar, Singapore dollar",Malay,1,79.54900260190807,2,3.7607993116307177,0
+Bulgaria,BG,Europe,6423207,110879.0,False,right,monday,True,True,metric,"GRC, MKD, ROU, SRB, TUR",359,Europe,Euro,Bulgarian,1,57.929878516220384,1,5.0448493004527935,0
+Burkina Faso,BF,Africa,22489126,272967.0,True,right,monday,True,True,metric,"BEN, CIV, GHA, MLI, NER, TGO",226,Africa,West African CFA franc,French,1,82.38770986969121,1,5.436110146732421,0
+Burundi,BI,Africa,12332788,27834.0,True,right,monday,True,True,metric,"COD, RWA, TZA",257,Africa,Burundian franc,"French, Rundi",2,443.083566860674,1,4.444575622902403,0
+Cabo Verde,CV,Africa,491233,4033.0,False,right,monday,True,True,metric,No land borders,238,Africa,Cape Verdean escudo,Portuguese,1,121.80337217951897,1,3.605628222007619,1
+Cambodia,KH,Asia,17816143,181035.0,False,right,monday,True,True,metric,"LAO, THA, VNM",855,Asia,"Cambodian riel, United States dollar",Khmer,1,98.4126992018118,2,5.257762546346605,0
+Cameroon,CM,Africa,29442327,475442.0,False,right,monday,True,True,metric,"CAF, TCD, COG, GNQ, GAB, NGA",237,Africa,Central African CFA franc,"English, French",2,61.92622233626815,1,5.677097544162354,0
+Canada,CA,Americas,41798407,9984670.0,False,right,sunday,True,True,metric,USA,1,North America,Canadian dollar,"English, French",2,4.186258233872526,1,6.999333715721757,0
+Caribbean Netherlands,BQ,Americas,31980,328.0,False,right,monday,False,False,metric,No land borders,599,North America,United States dollar,"English, Dutch, Papiamento",3,97.5,1,2.515873843711679,1
+Cayman Islands,KY,Americas,90577,264.0,False,left,monday,False,False,metric,No land borders,1,North America,Cayman Islands dollar,English,1,343.094696969697,1,2.4216039268698313,1
+Central African Republic,CF,Africa,5513282,622984.0,True,right,monday,True,True,metric,"CMR, TCD, COD, COG, SSD, SDN",236,Africa,Central African CFA franc,"French, Sango",2,8.849797105543642,1,5.794476892885588,0
+Chad,TD,Africa,20031602,1284000.0,True,right,monday,True,True,metric,"CMR, CAF, LBY, NER, NGA, SDN",235,Africa,Central African CFA franc,"Arabic, French",2,15.60093613707165,1,6.108565023732835,0
+Chile,CL,Americas,20150948,756102.0,False,right,monday,True,True,metric,"ARG, BOL, PER",56,South America,Chilean peso,Spanish,1,26.65109733871885,1,5.878580386835946,0
+China,CN,Asia,1404890000,9706961.0,False,right,monday,True,True,metric,"AFG, BTN, MMR, HKG, IND, KAZ, NPL, PRK, KGZ, LAO, MAC, MNG, PAK, RUS, TJK, VNM",86,Asia,Chinese yuan,Chinese,1,144.7301580793412,1,6.98708328474735,0
+Christmas Island,CX,Oceania,1692,135.0,False,left,monday,False,False,metric,No land borders,61,Asia,Australian dollar,English,1,12.533333333333333,1,2.130333768495006,1
+Cocos (Keeling) Islands,CC,Oceania,593,14.0,False,left,monday,False,False,metric,No land borders,61,Asia,Australian dollar,English,1,42.357142857142854,1,1.146128035678238,1
+Colombia,CO,Americas,53399171,1141748.0,False,right,monday,True,True,metric,"BRA, ECU, PAN, PER, VEN",57,South America,Colombian peso,Spanish,1,46.76966458447924,1,6.05757025952605,0
+Comoros,KM,Africa,944388,1862.0,False,right,monday,True,True,metric,No land borders,269,Africa,Comorian franc,"Arabic, French, Ngazidja Comorian",3,507.1901181525242,1,3.269979676645324,1
+Congo,CG,Africa,6332961,342000.0,False,right,monday,True,True,metric,"AGO, CMR, CAF, COD, GAB",242,Africa,Central African CFA franc,"French, Kongo, Lingala",3,18.517429824561404,1,5.534026106056135,0
+Cook Islands,CK,Oceania,15040,236.0,False,left,monday,False,False,metric,No land borders,682,Oceania,"Cook Islands dollar, New Zealand dollar","English, Cook Islands Maori",2,63.728813559322035,2,2.3729120029701067,1
+Costa Rica,CR,Americas,5160700,51100.0,False,right,monday,True,True,metric,"NIC, PAN",506,North America,Costa Rican colón,Spanish,1,100.9921722113503,1,4.708420900134713,0
+Croatia,HR,Europe,3874993,56594.0,False,right,monday,True,True,metric,"BIH, HUN, MNE, SRB, SVN",385,Europe,Euro,Croatian,1,68.4700321588861,1,4.752770390463606,0
+Cuba,CU,Americas,9434593,109884.0,False,right,monday,True,True,metric,No land borders,53,North America,Cuban peso,Spanish,1,85.85957009209712,1,5.040934460234407,1
+Curaçao,CW,Americas,155826,444.0,False,right,monday,False,False,metric,No land borders,599,North America,Caribbean guilder,"English, Dutch, Papiamento",3,350.9594594594595,1,2.6473829701146196,1
+Cyprus,CY,Europe,996600,9251.0,False,left,monday,True,True,metric,No land borders,357,Europe,Euro,"Greek, Turkish",2,107.72889417360285,1,3.966188680956137,1
+Czechia,CZ,Europe,10903655,78865.0,True,right,monday,True,True,metric,"AUT, DEU, POL, SVK",420,Europe,Czech koruna,"Czech, Slovak",2,138.25721169086412,1,4.896884307654437,0
+DRC,CD,Africa,116452000,2344858.0,False,right,monday,True,True,metric,"AGO, BDI, CAF, COG, RWA, SSD, TZA, UGA, ZMB",243,Africa,Congolese franc,"French, Kongo, Lingala, Luba-Lulua, Swahili",5,49.66270878663015,1,6.3701165478256465,0
+Denmark,DK,Europe,6044001,43094.0,False,right,monday,True,True,metric,DEU,45,Europe,Danish krone,Danish,1,140.25156634334246,1,4.634416807323513,0
+Djibouti,DJ,Africa,1066809,23200.0,False,right,monday,True,True,metric,"ERI, ETH, SOM",253,Africa,Djiboutian franc,"Arabic, French",2,45.98314655172414,1,4.365487984890899,0
+Dominica,DM,Americas,65431,751.0,False,left,monday,True,True,metric,No land borders,1,North America,Eastern Caribbean dollar,English,1,87.12516644474034,1,2.8756399370041685,1
+Dominican Republic,DO,Americas,11532151,48671.0,False,right,monday,True,True,metric,HTI,1,North America,Dominican peso,Spanish,1,236.9409093710834,1,4.687270269399873,0
+Ecuador,EC,Americas,18135478,276841.0,False,right,monday,True,True,metric,"COL, PER",593,South America,United States dollar,Spanish,1,65.50864214476901,1,5.442230409322141,0
+Egypt,EG,Africa,108613296,1002450.0,False,right,sunday,True,True,metric,"ISR, LBY, PSE, SDN",20,Africa,Egyptian pound,Arabic,1,108.34784378273231,1,6.001062720179375,0
+El Salvador,SV,Americas,6029976,21041.0,False,right,monday,True,True,metric,"GTM, HND",503,North America,United States dollar,Spanish,1,286.58219666365665,1,4.323066376363904,0
+Equatorial Guinea,GQ,Africa,1795834,28051.0,False,right,monday,True,True,metric,"CMR, GAB",240,Africa,Central African CFA franc,"French, Portuguese, Spanish",3,64.02032013118962,1,4.44794834818543,0
+Eritrea,ER,Africa,3682669,117600.0,False,right,monday,True,True,metric,"DJI, ETH, SDN",291,Africa,Eritrean nakfa,"Arabic, English, Tigrinya",3,31.315212585034015,1,5.070407321740119,0
+Estonia,EE,Europe,1360745,45227.0,False,right,monday,True,True,metric,"LVA, RUS",372,Europe,Euro,Estonian,1,30.08700554978221,1,4.655397781054425,0
+Eswatini,SZ,Africa,1235549,17364.0,True,left,monday,True,True,metric,"MOZ, ZAF",268,Africa,"Swazi lilangeni, South African rand","English, Swazi",2,71.15578207786224,2,4.239649777166663,0
+Ethiopia,ET,Africa,111652998,1104300.0,True,right,monday,True,True,metric,"DJI, ERI, KEN, SOM, SSD, SDN",251,Africa,Ethiopian birr,Amharic,1,101.10748709589785,1,6.043087072166329,0
+Falkland Islands,FK,Americas,3662,12173.0,False,left,monday,False,False,metric,No land borders,500,South America,Falkland Islands pound,English,1,0.3008297050850242,1,4.085397622016969,1
+Faroe Islands,FO,Europe,55466,1393.0,False,right,monday,False,False,metric,No land borders,298,Europe,"Danish krone, Faroese króna","Danish, Faroese",2,39.81765972720746,2,3.1439511164239633,1
+Fiji,FJ,Oceania,902623,18272.0,False,left,monday,True,True,metric,No land borders,679,Oceania,Fijian dollar,"English, Fijian, Fiji Hindi",3,49.399244746059544,1,4.261786086565754,1
+Finland,FI,Europe,5662086,338424.0,False,right,monday,True,True,metric,"NOR, SWE, RUS",358,Europe,Euro,"Finnish, Swedish",2,16.73074604637969,1,5.529461154301888,0
+France,FR,Europe,69081996,551695.0,False,right,monday,True,True,metric,"AND, BEL, DEU, ITA, LUX, MCO, ESP, CHE",33,Europe,Euro,French,1,125.21773081140847,1,5.741699047973963,0
+French Guiana,GF,Americas,254541,83534.0,False,right,monday,False,False,metric,"BRA, SUR",594,South America,Euro,French,1,3.047154452079393,1,4.921863277962004,0
+French Polynesia,PF,Oceania,278786,4167.0,False,right,monday,False,False,metric,No land borders,689,Oceania,CFP franc,French,1,66.90328773698104,1,3.619823500457278,1
+French Southern and Antarctic Lands,TF,Antarctic,400,7747.0,False,right,monday,False,False,metric,No land borders,262,Antarctica,Euro,French,1,0.051632890151026206,1,3.889133555966724,1
+Gabon,GA,Africa,2469296,267668.0,False,right,monday,True,True,metric,"CMR, COG, GNQ",241,Africa,Central African CFA franc,French,1,9.225219301522783,1,5.4275964539134405,0
+Gambia,GM,Africa,2422712,10689.0,False,right,monday,True,True,metric,SEN,220,Africa,Gambian dalasi,English,1,226.6546917391711,1,4.028937077070678,0
+Georgia,GE,Asia,3657000,69700.0,False,right,monday,True,True,metric,"ARM, AZE, RUS, TUR",995,Asia,Georgian lari,Georgian,1,52.46771879483501,1,4.84323277809801,0
+Germany,DE,Europe,83298787,357114.0,False,right,monday,True,True,metric,"AUT, BEL, CZE, DNK, FRA, LUX, NLD, POL, CHE",49,Europe,Euro,German,1,233.25545064041174,1,5.55280687624589,0
+Ghana,GH,Africa,34378768,238533.0,False,right,monday,True,True,metric,"BFA, CIV, TGO",233,Africa,Ghanaian cedi,English,1,144.12583583822783,1,5.377548470279662,0
+Gibraltar,GI,Europe,38196,6.0,False,right,monday,False,False,metric,ESP,350,Europe,Gibraltar pound,English,1,6366.0,1,0.7781512503836436,0
+Greece,GR,Europe,10372335,131990.0,False,right,monday,True,True,metric,"ALB, BGR, TUR, MKD",30,Europe,Euro,Greek,1,78.58424880672779,1,5.120541028862419,0
+Greenland,GL,Americas,56945,2166086.0,False,right,monday,False,False,metric,No land borders,299,North America,Danish krone,Greenlandic,1,0.026289353238975736,1,6.335675695402872,1
+Grenada,GD,Americas,109021,344.0,False,left,monday,True,True,metric,No land borders,1,North America,Eastern Caribbean dollar,English,1,316.92151162790697,1,2.53655844257153,1
+Guadeloupe,GP,Americas,400132,1628.0,False,right,monday,False,False,metric,No land borders,590,North America,Euro,French,1,245.78132678132678,1,3.2116544005531824,1
+Guam,GU,Oceania,153836,549.0,False,right,monday,False,False,imperial,No land borders,1,Oceania,United States dollar,"Chamorro, English, Spanish",3,280.2112932604736,1,2.739572344450092,1
+Guatemala,GT,Americas,18406359,108889.0,False,right,monday,True,True,metric,"BLZ, SLV, HND, MEX",502,North America,Guatemalan quetzal,Spanish,1,169.0378183287568,1,5.0369840094105784,0
+Guernsey,GG,Europe,64781,78.0,False,left,monday,False,False,metric,No land borders,44,Europe,"British pound, Guernsey pound","English, French, Norman",3,830.525641025641,2,1.8920946026904804,1
+Guinea,GN,Africa,17521167,245857.0,False,right,monday,True,True,metric,"CIV, GNB, LBR, MLI, SEN, SLE",224,Africa,Guinean franc,French,1,71.26568289696856,1,5.390682577963154,0
+Guinea-Bissau,GW,Africa,1890252,36125.0,False,right,monday,True,True,metric,"GIN, SEN",245,Africa,West African CFA franc,"Portuguese, Upper Guinea Crioulo",2,52.32531487889273,1,4.5578078557646045,0
+Guyana,GY,Americas,956044,214969.0,False,left,monday,True,True,metric,"BRA, SUR, VEN",592,South America,Guyanese dollar,English,1,4.447357525968861,1,5.332375836196396,0
+Haiti,HT,Americas,11867032,27750.0,False,right,monday,True,True,metric,DOM,509,North America,Haitian gourde,"French, Haitian Creole",2,427.6407927927928,1,4.443262987458695,0
+Heard Island and McDonald Islands,HM,Antarctic,0,412.0,False,right,monday,False,False,metric,No land borders,672,Antarctica,Australian dollar,English,1,0.0,1,2.6148972160331345,1
+Honduras,HN,Americas,10186738,112492.0,False,right,monday,True,True,metric,"GTM, SLV, NIC",504,North America,Honduran lempira,Spanish,1,90.55522170465456,1,5.051121638186103,0
+Hong Kong,HK,Asia,7498100,1104.0,False,left,monday,False,False,metric,CHN,852,Asia,Hong Kong dollar,"English, Chinese",2,6791.757246376812,1,3.0429690733931802,0
+Hungary,HU,Europe,9488428,93028.0,True,right,monday,True,True,metric,"AUT, HRV, ROU, SRB, SVK, SVN, UKR",36,Europe,Hungarian forint,Hungarian,1,101.99539923463904,1,4.968613684202172,0
+Iceland,IS,Europe,397710,103000.0,False,right,monday,True,True,metric,No land borders,354,Europe,Icelandic króna,Icelandic,1,3.8612621359223303,1,5.012837224705172,1
+India,IN,Asia,1429404000,3287590.0,False,left,monday,True,True,metric,"BGD, BTN, MMR, CHN, NPL, PAK",91,Asia,Indian rupee,"English, Hindi, Tamil",3,434.7877928817158,1,6.516877650765755,0
+Indonesia,ID,Asia,290125073,1904569.0,False,left,monday,True,True,metric,"TLS, MYS, PNG",62,Asia,Indonesian rupiah,Indonesian,1,152.33109065620621,1,6.27979671119304,0
+Iran,IR,Asia,87134000,1648195.0,False,right,saturday,True,True,metric,"AFG, ARM, AZE, IRQ, PAK, TUR, TKM",98,Asia,Iranian rial,Persian,1,52.866317395696505,1,6.21700859232107,0
+Iraq,IQ,Asia,46118793,438317.0,False,right,sunday,True,True,metric,"IRN, JOR, KWT, SAU, SYR, TUR",964,Asia,Iraqi dinar,"Arabic, Aramaic, Central Kurdish",3,105.21789709274339,1,5.641788314968394,0
+Ireland,IE,Europe,5525600,70273.0,False,left,monday,True,True,metric,GBR,353,Europe,Euro,"English, Irish",2,78.63048396966119,1,4.84678849424641,0
+Isle of Man,IM,Europe,84975,572.0,False,left,monday,False,False,metric,No land borders,44,Europe,"British pound, Manx pound","English, Manx",2,148.55769230769232,2,2.7573960287930244,1
+Israel,IL,Asia,10296300,20770.0,False,right,sunday,True,True,metric,"EGY, JOR, LBN, PSE, SYR",972,Asia,Israeli new shekel,"Arabic, Hebrew",2,495.7294174289841,1,4.317436496535099,0
+Italy,IT,Europe,58949500,301336.0,False,right,monday,True,True,metric,"AUT, FRA, SMR, SVN, CHE, VAT",39,Europe,Euro,"Italian, Catalan",2,195.62714046778348,1,5.479051019052695,0
+Ivory Coast,CI,Africa,33293101,322463.0,False,right,monday,True,True,metric,"BFA, GHA, GIN, LBR, MLI",225,Africa,West African CFA franc,French,1,103.24626701357985,1,5.508479890079248,0
+Jamaica,JM,Americas,2774538,10991.0,False,left,monday,True,True,metric,No land borders,1,North America,Jamaican dollar,"English, Jamaican Patois",2,252.4372668546993,1,4.041037207867029,1
+Japan,JP,Asia,122690000,377930.0,False,left,monday,True,True,metric,No land borders,81,Asia,Japanese yen,Japanese,1,324.6368375095917,1,5.5774113674854995,1
+Jersey,JE,Europe,104540,116.0,False,left,monday,False,False,metric,No land borders,44,Europe,"British pound, Jersey pound","English, French, Norman",3,901.2068965517242,2,2.0644579892269186,1
+Jordan,JO,Asia,11937000,89342.0,False,right,sunday,True,True,metric,"IRQ, ISR, PSE, SAU, SYR",962,Asia,Jordanian dinar,Arabic,1,133.61017214747824,1,4.951055670312243,0
+Kazakhstan,KZ,Asia,20633529,2724900.0,True,right,monday,True,True,metric,"CHN, KGZ, RUS, TKM, UZB",7,Asia,Kazakhstani tenge,"Kazakh, Russian",2,7.5722151271606295,1,6.435350568908045,0
+Kenya,KE,Africa,54227015,580367.0,False,left,monday,True,True,metric,"ETH, SOM, SSD, TZA, UGA",254,Africa,Kenyan shilling,"English, Swahili",2,93.43573118388882,1,5.763702710234772,0
+Kiribati,KI,Oceania,120740,811.0,False,left,monday,True,True,metric,No land borders,686,Oceania,"Australian dollar, Kiribati dollar","English, Gilbertese",2,148.87792848335388,2,2.909020854211156,1
+Kosovo,XK,Europe,1582322,10908.0,True,right,monday,False,True,metric,"ALB, MKD, MNE, SRB",383,Europe,Euro,"Albanian, Serbian",2,145.06068940227357,1,4.0377451292695925,0
+Kuwait,KW,Asia,4881254,17818.0,False,right,sunday,True,True,metric,"IRQ, SAU",965,Asia,Kuwaiti dinar,Arabic,1,273.9507239869795,1,4.250858954599295,0
+Kyrgyzstan,KG,Asia,7404300,199951.0,True,right,monday,True,True,metric,"CHN, KAZ, TJK, UZB",996,Asia,Kyrgyzstani som,"Kyrgyz, Russian",2,37.03057249026011,1,5.300923580479522,0
+Laos,LA,Asia,7745000,236800.0,True,right,monday,True,True,metric,"MMR, KHM, CHN, THA, VNM",856,Asia,Lao kip,Lao,1,32.70692567567568,1,5.3743816980508825,0
+Latvia,LV,Europe,1828600,64559.0,False,right,monday,True,True,metric,"BLR, EST, LTU, RUS",371,Europe,Euro,Latvian,1,28.324478384113757,1,4.809956794671798,0
+Lebanon,LB,Asia,5895466,10452.0,False,right,monday,True,True,metric,"ISR, SYR",961,Asia,Lebanese pound,"Arabic, French",2,564.0514734022197,1,4.019199401055288,0
+Lesotho,LS,Africa,2116427,30355.0,True,left,monday,True,True,metric,ZAF,266,Africa,"Lesotho loti, South African rand","English, Sotho",2,69.72251688354473,2,4.4822302372089675,0
+Liberia,LR,Africa,5248621,111369.0,False,right,monday,True,True,imperial,"GIN, CIV, SLE",231,Africa,Liberian dollar,English,1,47.128204437500564,1,5.046764320078979,0
+Libya,LY,Africa,7539852,1759540.0,False,right,sunday,True,True,metric,"DZA, TCD, EGY, NER, SDN, TUN",218,Africa,Libyan dinar,Arabic,1,4.285126794503109,1,6.245399144192987,0
+Liechtenstein,LI,Europe,41228,160.0,True,right,monday,True,True,metric,"AUT, CHE",423,Europe,Swiss franc,German,1,257.675,1,2.2041199826559246,0
+Lithuania,LT,Europe,2890874,65300.0,False,right,monday,True,True,metric,"BLR, LVA, POL, RUS",370,Europe,Euro,Lithuanian,1,44.2706584992343,1,4.814913181275074,0
+Luxembourg,LU,Europe,690959,2586.0,True,right,monday,True,True,metric,"BEL, FRA, DEU",352,Europe,Euro,"German, French, Luxembourgish",3,267.19218870843,1,3.4126285205443754,0
+Macau,MO,Asia,686500,30.0,False,left,monday,False,False,metric,CHN,853,Asia,Macanese pataca,"Portuguese, Chinese",2,22883.333333333332,1,1.4771212547196624,0
+Madagascar,MG,Africa,32658977,587041.0,False,right,monday,True,True,metric,No land borders,261,Africa,Malagasy ariary,"French, Malagasy",2,55.63321301237903,1,5.768668434215144,1
+Malawi,MW,Africa,21201635,118484.0,True,left,monday,True,True,metric,"MOZ, TZA, ZMB",265,Africa,Malawian kwacha,"English, Chichewa",2,178.9409118530772,1,5.073659707469633,0
+Malaysia,MY,Asia,34389400,330803.0,False,left,sunday,True,True,metric,"BRN, IDN, THA",60,Asia,Malaysian ringgit,"English, Malay",2,103.95734016922458,1,5.519569439446222,0
+Maldives,MV,Asia,515132,300.0,False,left,sunday,True,True,metric,No land borders,960,Asia,Maldivian rufiyaa,Divehi,1,1717.1066666666666,1,2.4771212547196626,1
+Mali,ML,Africa,23929000,1240192.0,True,right,monday,True,True,metric,"DZA, BFA, GIN, CIV, MRT, NER, SEN",223,Africa,West African CFA franc,French,1,19.29459309526267,1,6.09348892555386,0
+Malta,MT,Europe,588254,316.0,False,left,monday,True,True,metric,No land borders,356,Europe,Euro,"English, Maltese",2,1861.5632911392406,1,2.499687082618404,1
+Marshall Islands,MH,Oceania,37548,181.0,False,right,monday,True,True,metric,No land borders,692,Oceania,United States dollar,"English, Marshallese",2,207.44751381215468,1,2.2576785748691846,1
+Martinique,MQ,Americas,378243,1128.0,False,right,monday,False,False,metric,No land borders,596,North America,Euro,French,1,335.3218085106383,1,3.0523090996473234,1
+Mauritania,MR,Africa,4927532,1030700.0,False,right,monday,True,True,metric,"DZA, MLI, SEN, ESH",222,Africa,Mauritanian ouguiya,Arabic,1,4.780762588532066,1,6.0131322760460035,0
+Mauritius,MU,Africa,1240316,2040.0,False,left,monday,True,True,metric,No land borders,230,Africa,Mauritian rupee,"English, French, Mauritian Creole",3,607.9980392156863,1,3.3096301674258988,1
+Mayotte,YT,Africa,226915,374.0,False,right,monday,False,False,metric,No land borders,262,Africa,Euro,French,1,606.7245989304813,1,2.5728716022004803,1
+Mexico,MX,Americas,131231919,1964375.0,False,right,monday,True,True,metric,"BLZ, GTM, USA",52,North America,Mexican peso,Spanish,1,66.80594031180401,1,6.293224398361655,0
+Micronesia,FM,Oceania,75817,702.0,False,right,monday,True,True,metric,No land borders,691,Oceania,United States dollar,English,1,108.0014245014245,1,2.846337112129805,1
+Moldova,MD,Europe,2365600,33846.0,True,right,monday,True,True,metric,"ROU, UKR",373,Europe,Moldovan leu,Romanian,1,69.89304496838622,1,4.5295073501090375,0
+Monaco,MC,Europe,38857,2.02,False,right,monday,True,True,metric,FRA,377,Europe,Euro,French,1,19236.138613861385,1,0.3053513694466238,0
+Mongolia,MN,Asia,3591120,1564110.0,True,right,monday,True,True,metric,"CHN, RUS",976,Asia,Mongolian tögrög,Mongolian,1,2.2959510520359823,1,6.194267292658044,0
+Montenegro,ME,Europe,622902,13812.0,False,right,monday,True,True,metric,"ALB, BIH, HRV, UNK, SRB",382,Europe,Euro,Montenegrin,1,45.09860990443093,1,4.140256569677416,0
+Montserrat,MS,Americas,4386,102.0,False,left,monday,False,False,metric,No land borders,1,North America,Eastern Caribbean dollar,English,1,43.0,1,2.0086001717619175,1
+Morocco,MA,Africa,37254695,446550.0,False,right,monday,True,True,metric,"DZA, ESH, ESP",212,Africa,Moroccan dirham,"Arabic, Standard Moroccan Tamazight",2,83.42782443175456,1,5.649870093702406,0
+Mozambique,MZ,Africa,34958973,801590.0,False,left,monday,True,True,metric,"MWI, ZAF, SWZ, TZA, ZMB, ZWE",258,Africa,Mozambican metical,Portuguese,1,43.612037325814946,1,5.903952290644043,0
+Myanmar,MM,Asia,51375327,676578.0,False,right,monday,True,True,imperial,"BGD, CHN, IND, LAO, THA",95,Asia,Burmese kyat,Burmese,1,75.93407855413567,1,5.830317871911998,0
+Namibia,NA,Africa,3022401,825615.0,False,left,monday,True,True,metric,"AGO, BWA, ZAF, ZMB",264,Africa,"Namibian dollar, South African rand","Afrikaans, German, English, Herero, Hai‖om, Kwangali, Lozi, Ndonga, Tswana",9,3.6607874130193854,2,5.916777574736201,0
+Naoero,NR,Oceania,11680,21.0,False,left,monday,True,True,metric,No land borders,674,Oceania,Australian dollar,"English, Nauruan",2,556.1904761904761,1,1.3222192947339193,1
+Nepal,NP,Asia,30034040,147181.0,True,left,sunday,True,True,metric,"CHN, IND",977,Asia,Nepalese rupee,Nepali,1,204.06193734245588,1,5.167851749351047,0
+Netherlands,NL,Europe,18192693,41850.0,False,right,monday,True,True,metric,"BEL, DEU",31,Europe,Euro,Dutch,1,434.7118996415771,1,4.621695462329279,0
+New Caledonia,NC,Oceania,264596,18575.0,False,right,monday,False,False,metric,No land borders,687,Oceania,CFP franc,French,1,14.244737550471063,1,4.2689288224326125,1
+New Zealand,NZ,Oceania,4993923,270467.0,False,left,monday,True,True,metric,No land borders,64,Oceania,New Zealand dollar,"English, Maori, New Zealand Sign Language",3,18.464075099734902,1,5.432114283889234,1
+Nicaragua,NI,Americas,6874748,130373.0,False,right,monday,True,True,metric,"CRI, HND",505,North America,Nicaraguan córdoba,Spanish,1,52.73137842958281,1,5.115187659147906,0
+Niger,NE,Africa,27522750,1267000.0,True,right,monday,True,True,metric,"DZA, BEN, BFA, TCD, LBY, MLI, NGA",227,Africa,West African CFA franc,French,1,21.722770323599054,1,6.1027766148834415,0
+Nigeria,NG,Africa,223800000,923768.0,False,right,monday,True,True,metric,"BEN, CMR, TCD, NER",234,Africa,Nigerian naira,English,1,242.26862155865976,1,5.965562913892205,0
+Niue,NU,Oceania,1681,260.0,False,left,monday,False,False,metric,No land borders,683,Oceania,New Zealand dollar,"English, Niuean",2,6.4653846153846155,1,2.4149733479708178,1
+Norfolk Island,NF,Oceania,2188,36.0,False,left,monday,False,False,metric,No land borders,672,Oceania,Australian dollar,"English, Norfuk",2,60.77777777777778,1,1.5563025007672873,1
+North Korea,KP,Asia,25950000,120538.0,False,right,monday,True,True,metric,"CHN, KOR, RUS",850,Asia,North Korean won,Korean,1,215.28480645107766,1,5.0811239812569164,0
+North Macedonia,MK,Europe,1836713,25713.0,True,right,monday,True,True,metric,"ALB, BGR, GRC, UNK, SRB",389,Europe,Macedonian denar,Macedonian,1,71.43129934274492,1,4.410152749822068,0
+Northern Cyprus,,Europe,382836,3355.0,False,left,monday,False,True,metric,CYP,90,Europe,Turkish lira,Turkish,1,114.10909090909091,1,3.525692524505011,0
+Northern Mariana Islands,MP,Oceania,46078,464.0,False,right,monday,False,False,imperial,No land borders,1,Oceania,United States dollar,"Carolinian, Chamorro, English",3,99.30603448275862,1,2.6665179805548807,1
+Norway,NO,Europe,5636904,323802.0,False,right,monday,True,True,metric,"FIN, SWE, RUS",47,Europe,Norwegian krone,"Norwegian Nynorsk, Norwegian Bokmål, Northern Sami, Lule Sami, Southern Sami",5,17.40849037374692,1,5.5102795268950615,0
+Oman,OM,Asia,5454352,309500.0,False,right,sunday,True,True,metric,"SAU, ARE, YEM",968,Asia,Omani rial,Arabic,1,17.623108239095316,1,5.490660653356136,0
+Pakistan,PK,Asia,241499431,881912.0,False,left,monday,True,True,metric,"AFG, CHN, IND, IRN",92,Asia,Pakistani rupee,"English, Urdu",2,273.83620021045186,1,5.945425252001324,0
+Palau,PW,Oceania,16733,459.0,False,right,monday,True,True,metric,No land borders,680,Oceania,United States dollar,"English, Palauan",2,36.45533769063181,1,2.661812685537261,1
+Palestine,PS,Asia,5557096,6220.0,False,right,sunday,False,True,metric,"ISR, EGY, JOR",970,Asia,"Egyptian pound, Israeli new shekel, Jordanian dinar",Arabic,1,893.4237942122187,3,3.7937903846908188,0
+Panama,PA,Americas,4064780,75417.0,False,right,monday,True,True,metric,"COL, CRI",507,North America,"Panamanian balboa, United States dollar",Spanish,1,53.89739713857618,2,4.877469252686958,0
+Papua New Guinea,PG,Oceania,11781559,462840.0,False,left,monday,True,True,metric,IDN,675,Oceania,Papua New Guinean kina,"English, Hiri Motu, Tok Pisin",3,25.454928268948233,1,5.6654308849136665,0
+Paraguay,PY,Americas,6109644,406752.0,True,right,monday,True,True,metric,"ARG, BOL, BRA",595,South America,Paraguayan guaraní,"Guarani, Spanish",2,15.020562898277083,1,5.609329697040558,0
+Peru,PE,Americas,34157732,1285216.0,False,right,monday,True,True,metric,"BOL, BRA, CHL, COL, ECU",51,South America,Peruvian sol,"Aymara, Quechua, Spanish",3,26.577425117645593,1,6.108976123562065,0
+Philippines,PH,Asia,114849400,342353.0,False,right,monday,True,True,metric,No land borders,63,Asia,Philippine peso,"English, Filipino",2,335.4706983727322,1,5.534474137892653,1
+Pitcairn Islands,PN,Oceania,35,47.0,False,left,monday,False,False,metric,No land borders,64,Oceania,New Zealand dollar,English,1,0.7446808510638298,1,1.6720978579357175,1
+Poland,PL,Europe,37221000,312679.0,False,right,monday,True,True,metric,"BLR, CZE, DEU, LTU, RUS, SVK, UKR",48,Europe,Polish złoty,Polish,1,119.0390144525216,1,5.495098714340548,0
+Portugal,PT,Europe,11424031,92090.0,False,right,monday,True,True,metric,ESP,351,Europe,Euro,Portuguese,1,124.05289390813334,1,4.96421247296982,0
+Puerto Rico,PR,Americas,3184195,8870.0,False,right,monday,False,False,imperial,No land borders,1,North America,United States dollar,"English, Spanish",2,358.9847801578354,1,3.9479236198317262,1
+Qatar,QA,Asia,3370611,11586.0,False,right,sunday,True,True,metric,SAU,974,Asia,Qatari riyal,Arabic,1,290.92102537545315,1,4.063933524163039,0
+Romania,RO,Europe,19041322,238391.0,False,right,monday,True,True,metric,"BGR, HUN, MDA, SRB, UKR",40,Europe,Romanian leu,Romanian,1,79.87433250416333,1,5.377289855413341,0
+Russia,RU,Europe,146028325,17098242.0,False,right,monday,True,True,metric,"AZE, BLR, CHN, EST, FIN, GEO, KAZ, PRK, LVA, LTU, MNG, NOR, POL, UKR",7,"Europe, Asia",Russian ruble,Russian,1,8.54054615673354,1,7.232951459576486,0
+Rwanda,RW,Africa,14418145,26338.0,True,right,monday,True,True,metric,"BDI, COD, TZA, UGA",250,Africa,Rwandan franc,"English, French, Kinyarwanda",3,547.4274812058623,1,4.420582793331098,0
+Réunion,RE,Africa,840974,2511.0,False,right,monday,False,False,metric,No land borders,262,Africa,Euro,French,1,334.91596973317405,1,3.3998467127129226,1
+Saint Barthélemy,BL,Americas,4255,21.0,False,right,monday,False,False,metric,No land borders,590,North America,Euro,French,1,202.61904761904762,1,1.3222192947339193,1
+"Saint Helena, Ascension and Tristan da Cunha",SH,Africa,53192,394.0,False,left,monday,False,False,metric,No land borders,290,Africa,"British pound, Saint Helena pound",English,1,135.00507614213197,2,2.595496221825574,1
+Saint Kitts and Nevis,KN,Americas,54338,261.0,False,left,monday,True,True,metric,No land borders,1,North America,Eastern Caribbean dollar,English,1,208.19157088122606,1,2.416640507338281,1
+Saint Lucia,LC,Americas,184100,616.0,False,left,monday,True,True,metric,No land borders,1,North America,Eastern Caribbean dollar,English,1,298.8636363636364,1,2.7895807121644256,1
+Saint Martin,MF,Americas,38659,53.0,False,right,monday,False,False,metric,SXM,590,North America,Euro,French,1,729.4150943396227,1,1.724275869600789,0
+Saint Pierre and Miquelon,PM,Americas,5790,242.0,False,right,monday,False,False,metric,No land borders,508,North America,Euro,French,1,23.925619834710744,1,2.383815365980431,1
+Saint Vincent and the Grenadines,VC,Americas,109296,389.0,False,left,monday,True,True,metric,No land borders,1,North America,Eastern Caribbean dollar,English,1,280.9665809768638,1,2.5899496013257077,1
+Samoa,WS,Oceania,205557,2842.0,False,left,monday,True,True,metric,No land borders,685,Oceania,Samoan tālā,"English, Samoan",2,72.32828993666432,1,3.4536240735914507,1
+San Marino,SM,Europe,33605,61.0,True,right,monday,True,True,metric,ITA,378,Europe,Euro,Italian,1,550.9016393442623,1,1.7853298350107671,0
+Saudi Arabia,SA,Asia,35325004,2149690.0,False,right,sunday,True,True,metric,"IRQ, JOR, KWT, OMN, QAT, ARE, YEM",966,Asia,Saudi riyal,Arabic,1,16.43260377077625,1,6.332375836196396,0
+Senegal,SN,Africa,19575061,196722.0,False,right,monday,True,True,metric,"GMB, GIN, GNB, MLI, MRT",221,Africa,West African CFA franc,French,1,99.506211811592,1,5.293852931064884,0
+Serbia,RS,Europe,6532019,88361.0,True,right,monday,True,True,metric,"BIH, BGR, HRV, HUN, UNK, MKD, MNE, ROU",381,Europe,Serbian dinar,Serbian,1,73.92423127850522,1,4.946260622229098,0
+Seychelles,SC,Africa,123565,452.0,False,left,monday,True,True,metric,No land borders,248,Africa,Seychellois rupee,"Seychellois Creole, English, French",3,273.37389380530976,1,2.655138434811382,1
+Sierra Leone,SL,Africa,8460512,71740.0,False,right,monday,True,True,metric,"GIN, LBR",232,Africa,Sierra Leonean leone,English,1,117.93298020630053,1,4.8557613723399475,0
+Singapore,SG,Asia,6208500,710.0,False,left,monday,True,True,metric,No land borders,65,Asia,Singapore dollar,"English, Chinese, Malay, Tamil",4,8744.366197183099,1,2.8512583487190755,1
+Sint Maarten,SX,Americas,58477,34.0,False,right,monday,False,False,metric,MAF,1,North America,Caribbean guilder,"English, French, Dutch",3,1719.9117647058824,1,1.5314789170422551,0
+Slovakia,SK,Europe,5403009,49037.0,True,right,monday,True,True,metric,"AUT, CZE, HUN, POL, UKR",421,Europe,Euro,Slovak,1,110.18229092318046,1,4.690523892927589,0
+Slovenia,SI,Europe,2138751,20273.0,False,right,monday,True,True,metric,"AUT, HRV, ITA, HUN",386,Europe,Euro,Slovenian,1,105.49750900212105,1,4.3069180203772985,0
+Solomon Islands,SB,Oceania,828857,28896.0,False,left,monday,True,True,metric,No land borders,677,Oceania,Solomon Islands dollar,English,1,28.684143133997786,1,4.460837728633412,1
+Somalia,SO,Africa,20305907,637657.0,False,right,monday,True,True,metric,"DJI, ETH, KEN",252,Africa,Somali shilling,"Arabic, Somali",2,31.84456063369492,1,5.804587131598569,0
+Somaliland,,Africa,4914100,137600.0,False,right,monday,False,True,metric,"DJI, ETH, SOM",252,Africa,Somaliland shilling,"Somali, Arabic, English",3,35.71293604651163,1,5.1386184338994925,0
+South Africa,ZA,Africa,63015904,1221037.0,False,left,monday,True,True,metric,"BWA, LSO, MOZ, NAM, SWZ, ZWE",27,Africa,South African rand,"Afrikaans, English, Southern Ndebele, Northern Sotho, Sotho, Swazi, Tswana, Tsonga, Venda, Xhosa, Zulu",11,51.608513091740875,1,6.086728824184331,0
+South Georgia,GS,Antarctic,30,3903.0,False,right,monday,False,False,metric,No land borders,500,Antarctica,British pound,English,1,0.007686395080707148,1,3.5913985512812485,1
+South Korea,KR,Asia,51106229,100210.0,False,right,monday,True,True,metric,PRK,82,Asia,South Korean won,Korean,1,509.9913082526694,1,5.000911062131223,0
+South Ossetia,,Asia,56520,3900.0,True,right,monday,False,True,metric,"GEO, RUS",7,Asia,Russian ruble,"Ossetic, Russian",2,14.492307692307692,1,3.591064607026499,0
+South Sudan,SS,Africa,12703714,619745.0,True,right,sunday,True,True,metric,"CAF, COD, ETH, KEN, SDN, UGA",211,Africa,South Sudanese pound,English,1,20.498292039467845,1,5.792213031638053,0
+Spain,ES,Europe,49935642,505992.0,False,right,monday,True,True,metric,"AND, FRA, GIB, PRT, MAR",34,Europe,Euro,"Spanish, Catalan, Basque, Galician, Aranese",5,98.68859981976,1,5.7041436504696,0
+Sri Lanka,LK,Asia,21756000,65610.0,False,left,monday,True,True,metric,No land borders,94,Asia,Sri Lankan rupee,"Sinhala, Tamil",2,331.5957933241884,1,4.8169700377573,1
+Sudan,SD,Africa,53282719,1886068.0,False,right,monday,True,True,metric,"CAF, TCD, EGY, ERI, ETH, LBY, SSD",249,Africa,Sudanese pound,"Arabic, English",2,28.250688204242902,1,6.27555734666875,0
+Suriname,SR,Americas,616500,163820.0,False,left,monday,True,True,metric,"BRA, GUF, GUY",597,South America,Surinamese dollar,Dutch,1,3.763276767183494,1,5.214366921596604,0
+Svalbard and Jan Mayen,SJ,Europe,2562,61399.0,False,right,monday,False,False,metric,No land borders,47,Europe,Norwegian krone,Norwegian,1,0.041727063958696395,1,4.788161297883537,1
+Sweden,SE,Europe,10621725,450295.0,False,right,monday,True,True,metric,"FIN, NOR",46,Europe,Swedish krona,Swedish,1,23.588369846434006,1,5.65349712465677,0
+Switzerland,CH,Europe,9154896,41284.0,True,right,monday,True,True,metric,"AUT, FRA, ITA, LIE, DEU",41,Europe,Swiss franc,"French, Swiss German, Italian, Romansh",4,221.75409359558182,1,4.6157817693790255,0
+Syria,SY,Asia,26472497,185180.0,False,right,monday,True,True,metric,"IRQ, ISR, JOR, LBN, TUR",963,Asia,Syrian pound,Arabic,1,142.9554865536235,1,5.267594079761292,0
+São Tomé and Príncipe,ST,Africa,220372,964.0,False,right,monday,True,True,metric,No land borders,239,Africa,São Tomé and Príncipe dobra,Portuguese,1,228.60165975103735,1,2.984077033902831,1
+Taiwan,TW,Asia,23204000,36193.0,False,right,monday,False,True,metric,No land borders,886,Asia,New Taiwan dollar,Chinese,1,641.1184483187357,1,4.558624582816597,1
+Tajikistan,TJ,Asia,10721000,143100.0,True,right,monday,True,True,metric,"AFG, CHN, KGZ, UZB",992,Asia,Tajikistani somoni,"Russian, Tajik",2,74.91963661774983,1,5.155639633759776,0
+Tanzania,TZ,Africa,70038850,945087.0,False,left,monday,True,True,metric,"BDI, COD, KEN, MWI, MOZ, RWA, UGA, ZMB",255,Africa,Tanzanian shilling,"English, Swahili",2,74.10836251054135,1,5.975471789335492,0
+Thailand,TH,Asia,70250751,513120.0,False,left,monday,True,True,metric,"MMR, KHM, LAO, MYS",66,Asia,Thai baht,Thai,1,136.90900958840038,1,5.7102189425843655,0
+Timor-Leste,TL,Asia,1409452,14874.0,False,left,monday,True,True,metric,IDN,670,Oceania,United States dollar,"Portuguese, Tetum",2,94.75944601317735,1,4.172427777151465,0
+Togo,TG,Africa,8095498,56785.0,False,right,monday,True,True,metric,"BEN, BFA, GHA",228,Africa,West African CFA franc,French,1,142.56402218895835,1,4.754233630120203,0
+Tokelau,TK,Oceania,1411,12.0,False,left,monday,False,False,metric,No land borders,690,Oceania,New Zealand dollar,"English, Samoan, Tokelauan",3,117.58333333333333,1,1.0791812460476249,1
+Tonga,TO,Oceania,100179,747.0,False,left,monday,True,True,metric,No land borders,676,Oceania,Tongan paʻanga,"English, Tongan",2,134.10843373493975,1,2.873320601815399,1
+Trinidad and Tobago,TT,Americas,1512779,5130.0,False,left,monday,True,True,metric,No land borders,1,North America,Trinidad and Tobago dollar,English,1,294.88869395711504,1,3.7101173651118162,1
+Tunisia,TN,Africa,11992843,163610.0,False,right,monday,True,True,metric,"DZA, LBY",216,Africa,Tunisian dinar,Arabic,1,73.30140578204266,1,5.213809844641501,0
+Turkey,TR,Asia,86092168,783562.0,False,right,monday,True,True,metric,"ARM, AZE, BGR, GEO, GRC, IRN, IRQ, SYR",90,"Europe, Asia",Turkish lira,Turkish,1,109.87282180606002,1,5.894073366079106,0
+Turkmenistan,TM,Asia,7057841,488100.0,True,right,monday,True,True,metric,"AFG, IRN, KAZ, UZB",993,Asia,Turkmenistan manat,"Russian, Turkmen",2,14.459825855357508,1,5.688508807656521,0
+Turks and Caicos Islands,TC,Americas,52299,948.0,False,left,monday,False,False,metric,No land borders,1,North America,United States dollar,English,1,55.16772151898734,1,2.976808337338066,1
+Tuvalu,TV,Oceania,10643,26.0,False,left,monday,True,True,metric,No land borders,688,Oceania,"Australian dollar, Tuvaluan dollar","English, Tuvaluan",2,409.34615384615387,2,1.414973347970818,1
+Uganda,UG,Africa,45905417,241550.0,True,left,monday,True,True,metric,"COD, KEN, RWA, SSD, TZA",256,Africa,Ugandan shilling,"English, Swahili",2,190.04519561167461,1,5.383007041822538,0
+Ukraine,UA,Europe,28700000,603500.0,False,right,monday,True,True,metric,"BLR, HUN, MDA, POL, ROU, RUS, SVK",380,Europe,Ukrainian hryvnia,Ukrainian,1,47.55592377796189,1,5.780677274433368,0
+United Arab Emirates,AE,Asia,11027129,83600.0,False,right,sunday,True,True,metric,"OMN, SAU",971,Asia,United Arab Emirates dirham,Arabic,1,131.90345693779904,1,4.922206277439017,0
+United Kingdom,GB,Europe,66912637,242900.0,False,left,monday,True,True,metric,IRL,44,Europe,British pound,English,1,275.4740098806093,1,5.385427514805131,0
+United States,US,Americas,341784857,9372610.0,False,right,sunday,True,True,imperial,"CAN, MEX",1,North America,United States dollar,English,1,36.46634790095822,1,6.97186054614482,0
+United States Minor Outlying Islands,UM,Americas,300,34.2,False,right,monday,False,False,metric,No land borders,1,Oceania,United States dollar,English,1,8.771929824561402,1,1.534026106056135,1
+United States Virgin Islands,VI,Americas,87146,347.0,False,right,monday,False,False,imperial,No land borders,1,North America,United States dollar,English,1,251.14121037463977,1,2.5403294747908736,1
+Uruguay,UY,Americas,3480601,181034.0,False,right,monday,True,True,metric,"ARG, BRA",598,South America,Uruguayan peso,Spanish,1,19.226228222322877,1,5.257760147386838,0
+Uzbekistan,UZ,Asia,39047321,447400.0,True,right,monday,True,True,metric,"AFG, KAZ, KGZ, TJK, TKM",998,Asia,Uzbekistani soʻm,"Russian, Uzbek",2,87.27608627626286,1,5.650695979760611,0
+Vanuatu,VU,Oceania,321409,12189.0,False,right,monday,True,True,metric,No land borders,678,Oceania,Vanuatu vatu,"Bislama, English, French",3,26.368775125112805,1,4.085968077046074,1
+Vatican City,VA,Europe,882,0.44,True,right,monday,False,True,metric,ITA,379,Europe,Euro,"Italian, Latin",2,2004.5454545454545,1,-0.3565473235138126,0
+Venezuela,VE,Americas,28633711,916445.0,False,right,monday,True,True,metric,"BRA, COL, GUY",58,South America,Venezuelan bolívar soberano,Spanish,1,31.244331083698423,1,5.962106406108656,0
+Vietnam,VN,Asia,102300000,331212.0,False,right,monday,True,True,metric,"KHM, CHN, LAO",84,Asia,Vietnamese đồng,Vietnamese,1,308.8656208108402,1,5.520106063135104,0
+Wallis and Futuna,WF,Oceania,11151,142.0,False,right,monday,False,False,metric,No land borders,681,Oceania,CFP franc,French,1,78.52816901408451,1,2.1522883443830563,1
+Western Sahara,EH,Africa,510713,266000.0,False,right,monday,False,False,metric,"DZA, MRT, MAR",212,Africa,"Algerian dinar, Moroccan dirham, Mauritanian ouguiya","Hassaniya Arabic, Spanish",2,1.9199736842105264,3,5.424881636631067,0
+Yemen,YE,Asia,32684503,527968.0,False,right,sunday,True,True,metric,"OMN, SAU",967,Asia,Yemeni rial,Arabic,1,61.90621969513304,1,5.7226076008584865,0
+Zambia,ZM,Africa,23003214,752612.0,True,left,monday,True,True,metric,"AGO, BWA, COD, MWI, MOZ, NAM, TZA, ZWE",260,Africa,Zambian kwacha,English,1,30.564506013722873,1,5.876571138634703,0
+Zimbabwe,ZW,Africa,16175966,390757.0,True,left,monday,True,True,metric,"BWA, MOZ, ZAF, ZMB",263,Africa,"United States dollar, Zimbabwe Gold","Barwe, English, Kalanga, Khoisan languages, Ndau, Northern Ndebele, Chichewa, Shona, Sotho, Tonga (Zambia), Tswana, Tsonga, Venda, Xhosa, Zimbabwean Sign Language",15,41.39648426003885,2,5.591906766689032,0
+Åland Islands,AX,Europe,30654,1580.0,False,right,monday,False,False,metric,No land borders,358,Europe,Euro,Swedish,1,19.40126582278481,1,3.1986570869544226,1

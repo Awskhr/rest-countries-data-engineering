@@ -1,0 +1,6 @@
+{
+  "train_countries": 201,
+  "test_countries": 51,
+  "train_r2": 0.844,
+  "test_r2": 0.821
+}
